@@ -12,7 +12,7 @@
   <img src="docs/readme/8.png" height="36" align="middle" alt="8">&nbsp;animations
 </p>
 
-**Try it offline.** Open [index.html](index.html) in your browser to explore the catalog, switch backgrounds and copy the HTML.
+**Try it offline.** Open [Site](https://alexx307.github.io/LiquidFont/) in your browser to explore the catalog, switch backgrounds and copy the HTML.
 
 ## <img src="docs/readme/download.png" width="32" align="middle" alt=""> Install
 
