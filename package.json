@@ -1,0 +1,31 @@
+{
+  "name": "@alexx307/liquidfont",
+  "version": "0.1.0",
+  "description": "Glass effects for text, icons and emojis using CSS and optional SVG highlights.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexx307/LiquidFont.git"
+  },
+  "main": "./lib/liquidfont.css",
+  "style": "./lib/liquidfont.css",
+  "exports": {
+    ".": "./lib/liquidfont.css",
+    "./liquidfont.css": "./lib/liquidfont.css",
+    "./relief": "./lib/liquidfont.js",
+    "./liquidfont.js": "./lib/liquidfont.js"
+  },
+  "files": [
+    "lib/liquidfont.css",
+    "lib/liquidfont.js",
+    "lib/icons/LICENSE-Tabler.txt",
+    "docs/installation.md"
+  ],
+  "scripts": {
+    "build": "python -B tools/build.py",
+    "test": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "@tabler/icons": "3.34.1",
+    "playwright-core": "1.52.0"
+  }
+}

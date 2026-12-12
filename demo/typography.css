@@ -1,0 +1,135 @@
+:root {
+  --silver-text: linear-gradient(
+    180deg,
+    #fff 20%,
+    #e0e6ff 44%,
+    #d5dcff 55%,
+    #f7f8ff 78%
+  );
+  --smoke-text: linear-gradient(
+    180deg,
+    #15152c 20%,
+    #31315b 44%,
+    #232346 55%,
+    #0c0d23 78%
+  );
+  --text-glass: var(--silver-text);
+  --link-glass: linear-gradient(180deg, #f3edff 18%, #c6baff 52%, #dcd7ff 85%);
+}
+
+[data-mode="light"] {
+  --text-glass: var(--smoke-text);
+  --link-glass: linear-gradient(180deg, #2e1768 15%, #644dc0 45%, #372172 70%);
+}
+
+.lf.site-text {
+  --lf-fill: var(--text-glass);
+  display: inline;
+  font-weight: 600;
+  letter-spacing: normal;
+  filter: none;
+  background-size: 100% 1lh;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+.article p.site-text {
+  font-size: 16px;
+  line-height: 1.7;
+  display: block;
+  font-weight: 500;
+  filter: none;
+}
+
+.article :is(a, code).site-text,
+.section-title a,
+nav a[aria-current],
+#customize,
+#style-label,
+#count.site-text,
+output.site-text,
+.site-text.brackets {
+  --text-glass: var(--link-glass);
+}
+
+.hero p,
+.hero .secondary {
+  --text-glass: var(--silver-text);
+}
+
+.hero p .site-text {
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  filter: drop-shadow(0 1px 2px #100f41);
+}
+
+.primary {
+  --text-glass: var(--smoke-text);
+}
+
+.gallery .site-text {
+  max-width: 100%;
+  min-width: 0;
+}
+
+pre .site-text {
+  display: block;
+  font-weight: 500;
+  filter: none;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+:is(input, select) {
+  text-shadow: none;
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .lf.site-text {
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+}
+
+.site-text::selection {
+  color: HighlightText;
+  -webkit-text-fill-color: HighlightText;
+  background: Highlight;
+  text-shadow: none;
+}
+
+@media (forced-colors: active), print {
+  .lf.site-text {
+    background: none;
+    color: CanvasText;
+    -webkit-text-fill-color: CanvasText;
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+  }
+}
+
+.gallery .site-text,
+#styles .site-text {
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+@media (max-width: 740px) {
+  #styles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .gallery .site-text,
+  #styles .site-text {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 365px) {
+  nav {
+    font-size: 12px;
+  }
+  .gallery,
+  #styles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

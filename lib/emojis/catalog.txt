@@ -1,0 +1,59 @@
+[Expressions]
+smile Smile | 🙂😊
+cool Sunglasses | 😎
+happy Happy | 😄😃
+laugh Laugh | 😆
+grin Grin | 😁
+joy Tears of joy | 😂
+rofl Rolling on the floor laughing | 🤣
+love Heart eyes | 😍🥰
+kiss Kiss | 😘😗😚
+star-struck Star-struck | 🤩
+party Party face | 🥳
+wink Wink | 😉
+tongue Tongue out | 😛
+tease Playful wink | 😜😝
+pleading Pleading | 🥺🥹
+sleepy Sleepy | 😴😪
+sad Sad | 😔😞🙁
+cry Crying | 😭😢
+angry Angry | 😠
+furious Furious | 😡🤬
+annoyed Annoyed | 😒
+neutral Neutral | 😐
+empty Speechless | 😶
+confused Confused | 😕
+puzzled Puzzled | 🧐🤨
+nervous Nervous | 😬😅
+nerd Nerd | 🤓
+sick Sick | 🤒🤢
+silent Zipped lips | 🤐
+surprised Surprised | 😮😲😯
+sing Singing | 🎤🎶
+dizzy Dizzy | 😵
+kid Kid | 👶🧒
+unamused Unamused | 😑
+look-up Looking up | 🙄
+look-left Looking left | 👈
+look-right Looking right | 👉
+[Reactions]
+fire Fire | 🔥
+skull Skull | 💀☠
+ghost Ghost | 👻
+heart Heart | ❤💖💕
+heart-broken Broken heart | 💔
+star Star | ⭐🌟
+gem Diamond | 💎
+crown Crown | 👑
+sparkles Sparkles | ✨
+bolt Lightning | ⚡
+thumb-up Thumbs up | 👍
+thumb-down Thumbs down | 👎
+hand-love Love you | 🤟
+victory Victory | ✌
+hand-stop Raised hand | ✋🖐
+peace Peace | ☮
+confetti Confetti | 🎉🎊
+balloon Balloon | 🎈
+poo Poop | 💩
+alien Alien | 👽

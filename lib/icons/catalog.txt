@@ -1,0 +1,208 @@
+[Interface]
+home Home
+settings Settings
+search Search
+menu Menu
+x Close
+check Confirm
+plus Add
+minus Remove
+edit Edit
+trash Delete
+copy Copy
+clipboard Clipboard
+download Download
+upload Upload
+share Share
+link Link
+filter Filter
+adjustments Adjustments
+layout-grid Grid
+list List
+eye Show
+eye-off Hide
+lock Lock
+key Key
+bookmark Bookmark
+[Gaming]
+gamepad=device-gamepad-2 Gamepad
+device-gamepad Controller
+dice Die
+dice-2 Two dots
+dice-3 Three dots
+dice-4 Four dots
+dice-5 Five dots
+dice-6 Six dots
+trophy Trophy
+medal Medal
+award Award
+puzzle Puzzle
+chess Chess
+chess-king King
+chess-queen Queen
+chess-rook Rook
+chess-bishop Bishop
+chess-knight Knight
+cards Playing cards
+poker-chip Poker chip
+ghost Ghost
+alien Alien
+target Target
+leaderboard=scoreboard Leaderboard
+ball-football Football
+[Hardware]
+gpu Graphics card
+cpu Processor
+ram=device-sd-card Memory
+device-desktop Desktop
+device-laptop Laptop
+device-mobile Phone
+device-tablet Tablet
+keyboard Keyboard
+mouse Mouse
+headphones Headphones
+printer Printer
+server Server
+database Database
+usb USB
+bluetooth Bluetooth
+wifi Wi-Fi
+antenna Antenna
+router Router
+battery Battery
+battery-charging Charging
+temperature Temperature
+fps=gauge FPS counter
+ping=activity Latency
+plug Plug
+power Power
+[Media]
+play=player-play Play
+pause=player-pause Pause
+stop=player-stop Stop
+player-record Record
+player-skip-back Previous
+player-skip-forward Next
+player-track-next Fast forward
+player-track-prev Rewind
+volume Volume
+volume-2 Low volume
+volume-3 Mute
+music Music
+microphone Microphone
+microphone-off Mic off
+camera Camera
+video Video
+photo Photo
+movie Movie
+radio Radio
+disc Disc
+playlist Playlist
+repeat Repeat
+arrows-shuffle Shuffle
+maximize Maximize
+minimize Minimize
+[Communication]
+user User
+users Group
+user-plus Add user
+user-check Verified user
+user-circle Profile
+message Message
+messages Chat
+message-circle Speech bubble
+mail Mail
+mail-open=mail-opened Open mail
+send Send
+phone Phone
+phone-call Phone call
+bell Notification
+bell-off Notifications off
+broadcast Broadcast
+at At sign
+world World
+language Language
+hash Hashtag
+address-book Address book
+inbox Inbox
+paperclip Attachment
+pencil Pencil
+quote Quote
+[Navigation]
+arrow-up Up
+arrow-down Down
+arrow-left Left
+arrow-right Right
+arrow-up-right Up right
+arrow-up-left Up left
+arrow-back Back
+arrow-forward Forward
+chevron-up Chevron up
+chevron-down Chevron down
+chevron-left Chevron left
+chevron-right Chevron right
+refresh Refresh
+rotate Rotate
+zoom-in Zoom in
+zoom-out Zoom out
+map Map
+map-pin Map pin
+compass Compass
+navigation Navigation
+route Route
+location Location
+current-location Current location
+flag Flag
+sign-right Road sign
+[Weather & transport]
+sun Sun
+moon Moon
+cloud Cloud
+cloud-rain Rain
+cloud-snow Snow
+cloud-storm Storm
+cloud-fog Fog
+wind Wind
+snowflake Snowflake
+umbrella Umbrella
+sunrise Sunrise
+sunset Sunset
+rainbow Rainbow
+car Car
+motorbike Motorcycle
+bike Bicycle
+plane Airplane
+train Train
+bus Bus
+truck Truck
+ship Ship
+sailboat Sailboat
+helicopter Helicopter
+gas-station Gas station
+steering-wheel Steering wheel
+[Objects]
+heart Heart
+star Star
+bolt Lightning
+crown Crown
+gem=diamond Diamond
+flame Flame
+gift Gift
+cake Cake
+coffee Coffee
+shopping-cart Shopping cart
+wallet Wallet
+coin Coin
+credit-card Credit card
+calendar Calendar
+clock Clock
+alarm Alarm
+hourglass Hourglass
+folder Folder
+file File
+book Book
+bulb Light bulb
+brush Brush
+palette Palette
+rocket Rocket
+sparkles Sparkles

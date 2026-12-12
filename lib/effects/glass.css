@@ -1,0 +1,124 @@
+.lf-frosted:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(145deg, #fff, #ffffff80 55%, #fffd);
+}
+
+.lf-crystal:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill:
+    linear-gradient(
+      120deg,
+      transparent 28%,
+      #fff9 34%,
+      transparent 35% 62%,
+      #fffa 67%,
+      transparent 70%
+    ),
+    linear-gradient(
+      171deg,
+      #fff 10%,
+      #cce2ff65 43%,
+      #fff 48%,
+      #6863b04d 49%,
+      #fffd 90%
+    );
+}
+
+.lf-chrome:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(
+    177deg,
+    #424761 8%,
+    #fff 25%,
+    #858da7 45%,
+    white 49%,
+    #202039 51%,
+    #afb6d1 67%,
+    white 79%,
+    #555974 94%
+  );
+}
+
+.lf-adaptive:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(170deg, #fff, #fffb 45%, #fff);
+  mix-blend-mode: difference;
+}
+
+.lf-liquid:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(
+    163deg,
+    #fff9 2%,
+    transparent 33%,
+    #bddbff96 47%,
+    #fff9 49%,
+    #37218c44 50%,
+    transparent 64%,
+    #fff9
+  );
+}
+.lf-ice:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(
+    150deg,
+    #fff,
+    #a2e8ff 32%,
+    #409fee99 55%,
+    #e0ffff 75%,
+    #5fbdfb
+  );
+}
+.lf-diamond:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: repeating-conic-gradient(
+    from 25deg at 44% 63%,
+    #fff 0deg,
+    #a4caff99 32deg,
+    #68698f 33deg,
+    #fff 60deg
+  );
+}
+.lf-gold:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(
+    170deg,
+    #ffdc7f,
+    #b66a16 26%,
+    #fffec7 40%,
+    #ffc755 52%,
+    #8c4906 56%,
+    #ffea94 83%,
+    #ffad45
+  );
+}
+.lf-holographic:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(
+    120deg,
+    #bd98ff,
+    #90edff,
+    #ffd6fa,
+    #8a8cff,
+    #d2fcff,
+    #ed9bff
+  );
+}
+.lf-iridescent:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: radial-gradient(
+    ellipse at 30% 0%,
+    #fff,
+    #ffb1e9aa 36%,
+    #795effaa 58%,
+    #5cecfcce 80%,
+    #ffc099
+  );
+}
+:is(.lf-dark, .lf-obsidian):is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(
+    165deg,
+    #77798a,
+    #181928 32%,
+    #434359 45%,
+    #090914 52%,
+    #272939 86%,
+    #090911
+  );
+  -webkit-text-stroke-color: #8a8eab9c;
+}
+.lf-neon:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill: linear-gradient(#fff, #f8a9ff 49%, #b86fff);
+  filter: var(--lf-light, brightness(1)) drop-shadow(0 0 0.04em #d044ff)
+    drop-shadow(0 0 0.09em #7344ff);
+}

@@ -1,0 +1,96 @@
+:is(.lf, .lf-icon, .lf-emoji) {
+  --lf-fill:
+    linear-gradient(165deg, #fff9 3%, #ffffff26 40%, #fff5 63%, #fff1 80%),
+    linear-gradient(
+      178deg,
+      #fff9 9%,
+      #fff2 26%,
+      #ffffff09 48%,
+      #13112b25 56%,
+      #fff3 79%,
+      #fffb 94%
+    );
+  display: inline-block;
+  vertical-align: baseline;
+  filter: var(--lf-light, brightness(1)) drop-shadow(0 0.024em 0.032em #090723a6);
+}
+
+.lf {
+  --lf-light: var(--lf-text-light, brightness(1));
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .lf {
+    background-image: var(--lf-fill);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: clamp(0px, 0.025em - 0.6px, 0.007em) #ffffffba;
+  }
+  .lf:where(.lf-glass, .lf-liquid, .lf-frosted, :not([class*="lf-"])) {
+    -webkit-text-fill-color: rgb(from currentColor r g b / clamp(0, tan(atan2(44px - 1em, 24px)), .88));
+  }
+}
+
+:is(.lf-icon, .lf-emoji) {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+
+/* Le filtre du parent reçoit la silhouette déjà découpée. */
+:is(.lf-icon, .lf-emoji)::before {
+  content: var(--lf-symbol, none);
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-image: var(--lf-fill);
+  -webkit-mask: var(--lf-mask) center/contain no-repeat;
+  mask: var(--lf-mask) center/contain no-repeat;
+}
+
+.lf-emoji {
+  position: relative;
+  filter: drop-shadow(0 .022em .03em #17133255);
+}
+
+.lf-emoji.lf-color::before {
+  --lf-fill: var(--lf-mask);
+  background-size: contain;
+}
+
+.lf-emoji.lf-glass {
+  --lf-fill: var(--lf-pane);
+}
+
+.lf-emoji:not(.lf-color, .lf-glass)::before {
+  filter: var(--lf-light, none);
+}
+
+.lf-emoji:not(.lf-color, .lf-glass)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--lf-features) center / contain no-repeat;
+  filter: drop-shadow(0 0 .022em #fff);
+}
+
+@media (forced-colors: active) {
+  :is(.lf, .lf-icon, .lf-emoji),
+  :is(.lf, .lf-icon, .lf-emoji):is(.lf-adaptive, .lf-neon),
+  .lf-emoji:not(.lf-color, .lf-glass)::before {
+    filter: none;
+    mix-blend-mode: normal;
+  }
+  .lf {
+    -webkit-text-fill-color: CanvasText;
+    background: none;
+    -webkit-text-stroke: 0;
+  }
+  :is(.lf-icon, .lf-emoji)::before {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+}

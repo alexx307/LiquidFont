@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LiquidFont</title>
+    <link rel="stylesheet" href="lib/liquidfont.css" />
+    <link rel="stylesheet" href="demo/demo.css" />
+    <script defer src="lib/liquidfont.js"></script>
+    <link rel="stylesheet" href="demo/site.css" />
+    <link rel="stylesheet" href="demo/typography.css" />
+    <script defer src="demo/catalog-data.js"></script>
+    <script defer src="demo/demo.js"></script>
+    <script defer src="demo/site.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <a href="#home">
+          <svg
+            width="32"
+            height="38"
+            viewBox="0 0 32 38"
+            fill="none"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="lf-ice" x2=".8" y2="1">
+                <stop stop-color="white" />
+                <stop offset=".44" stop-color="#b2cbff" />
+                <stop offset=".7" stop-color="#7175ff" />
+                <stop offset="1" stop-color="#f6dbff" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M16 1C13 7 2 15 2 23a14 14 0 0 0 28 0C30 16 22 9 16 1Z"
+              fill="url(#lf-ice)"
+            />
+            <path fill="#13152b" d="M18 9C20 19 2 21 9 31 8 24 26 23 18 9Z" />
+            <path
+              d="M13 33Q26 34 27 21"
+              stroke="white"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="lf lf-frosted" data-liquid>LiquidFont</span>
+        </a>
+      </h1>
+
+      <nav aria-label="Navigation">
+        <a href="#home">
+          <i
+            class="lf-icon lf-home lf-frosted"
+            data-liquid
+            aria-hidden="true"
+          ></i>
+          <span class="lf site-text">Home</span>
+        </a>
+        <a href="#icons">
+          <i
+            class="lf-icon lf-layout-grid lf-frosted"
+            data-liquid
+            aria-hidden="true"
+          ></i>
+          <span class="lf site-text">Icons</span>
+        </a>
+        <a href="#emojis">
+          <i class="lf-emoji lf-smile lf-glass" aria-hidden="true"></i>
+          <span class="lf site-text">Emojis</span>
+        </a>
+        <a href="#playground">
+          <i
+            class="lf-icon lf-adjustments lf-frosted"
+            data-liquid
+            aria-hidden="true"
+          ></i>
+          <span class="lf site-text">Playground</span>
+        </a>
+        <a href="#documentation">
+          <i
+            class="lf-icon lf-book lf-frosted"
+            data-liquid
+            aria-hidden="true"
+          ></i>
+          <span class="lf site-text">Documentation</span>
+        </a>
+      </nav>
+      <div class="actions">
+        <button id="mode" aria-label="Switch theme">
+          <i
+            class="lf-icon lf-sun lf-frosted"
+            data-liquid
+            aria-hidden="true"
+          ></i>
+        </button>
+        <a class="primary" href="#install">
+          <i class="lf-icon lf-download lf-obsidian" aria-hidden="true"></i>
+          <span class="lf site-text">Install</span>
+        </a>
+      </div>
+    </header>
+    <main>
+      <section id="home" hidden>
+        <div class="hero">
+          <canvas aria-hidden="true"></canvas>
+          <div class="lf lf-glass lf-shimmer">LiquidFont</div>
+          <p><span class="lf site-text">200 icons · 57 emojis · 13 finishes</span></p>
+          <div class="actions">
+            <a class="primary" href="#icons">
+              <span class="lf site-text">Browse icons</span>
+              <i
+                class="lf-icon lf-arrow-right lf-obsidian"
+                aria-hidden="true"
+              ></i>
+            </a>
+            <a class="secondary" href="#playground">
+              <i class="lf-icon lf-palette lf-frosted" aria-hidden="true"></i>
+              <span class="lf site-text">Open playground</span>
+            </a>
+          </div>
+        </div>
+        <div class="section-title">
+          <h2 class="lf lf-frosted" data-liquid>Featured</h2>
+          <a href="#emojis">
+            <span class="lf site-text">All emojis</span>
+            <i
+              class="lf-icon lf-arrow-right lf-frosted"
+              data-liquid
+              aria-hidden="true"
+            ></i>
+          </a>
+        </div>
+        <div id="featured" class="gallery"></div>
+      </section>
+      <section id="catalog" hidden>
+        <div class="section-title">
+          <h2 class="lf lf-frosted" data-liquid id="collection"></h2>
+          <span class="lf site-text" id="count" aria-live="polite"></span>
+        </div>
+        <div class="filters">
+          <div class="search-field">
+            <i
+              class="lf-icon lf-search lf-frosted"
+              data-liquid
+              aria-hidden="true"
+            ></i>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search by name or class…"
+              aria-label="Search"
+            />
+          </div>
+          <select id="category" aria-label="Category"></select>
+          <select id="finish" aria-label="Finish"></select>
+        </div>
+        <div id="results" class="gallery"></div>
+        <p class="lf site-text" id="empty" hidden>
+          No matches. Try another name or category.
+        </p>
+      </section>
+      <section id="playground" hidden>
+        <section id="preview" aria-label="Preview">
+          <canvas aria-hidden="true"></canvas>
+          <div id="output"><span class="lf lf-glass">144 FPS</span></div>
+          <button id="expand" title="Enter fullscreen" aria-label="Enter fullscreen">
+            <i class="lf-icon lf-maximize lf-frosted" aria-hidden="true"></i>
+          </button>
+          <div id="themes" role="group" aria-label="Background">
+            <button
+              data-theme="aurora"
+              aria-label="Aurora"
+              aria-pressed="true"
+            ></button>
+            <button data-theme="sunset" aria-label="Sunset"></button>
+            <button data-theme="ocean" aria-label="Ocean"></button>
+            <button data-theme="graphite" aria-label="Graphite"></button>
+            <button data-theme="snow" aria-label="Snow"></button>
+          </div>
+        </section>
+        <div class="row">
+          <div>
+            <label for="content"><span class="lf site-text">Content</span></label>
+            <select id="content">
+              <option value="text">Text</option>
+            </select>
+          </div>
+          <div>
+            <label for="animation"><span class="lf site-text">Animation</span></label>
+            <select id="animation">
+              <option value="">None</option>
+              <option value="spin">Spin</option>
+              <option value="beat">Beat</option>
+              <option value="bounce">Bounce</option>
+              <option value="float">Float</option>
+              <option value="shimmer">Shimmer</option>
+              <option value="shake">Shake</option>
+              <option value="fade">Fade</option>
+              <option value="flip">Flip</option>
+            </select>
+          </div>
+          <div id="text-field">
+            <label for="entry"><span class="lf site-text">Text</span></label>
+            <input id="entry" value="144 FPS" maxlength="60" />
+          </div>
+          <div>
+            <label for="size">
+              <span class="lf site-text">Size</span>
+              <output class="lf site-text" for="size">180 px</output>
+            </label>
+            <input type="range" min="14" max="280" value="180" id="size" />
+          </div>
+        </div>
+        <div class="label" id="style-label">
+          <i
+            class="lf-icon lf-palette lf-frosted"
+            data-liquid
+            aria-hidden="true"
+          ></i>
+          <span class="lf site-text">Style</span>
+        </div>
+        <div id="styles" role="group" aria-labelledby="style-label"></div>
+        <div class="bar">
+          <span>
+            <span class="lf site-text brackets">&lt;/&gt;</span>
+            <span class="lf site-text">HTML</span>
+          </span>
+          <button id="copy">
+            <i
+              class="lf-icon lf-copy lf-frosted"
+              data-liquid
+              aria-hidden="true"
+            ></i>
+            <span class="lf site-text" aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <pre><code class="lf site-text"></code></pre>
+      </section>
+      <section id="documentation" class="article" hidden>
+        <h2 class="lf lf-frosted" data-liquid>Documentation</h2>
+        <h3 class="lf lf-frosted" data-liquid>Install with npm</h3>
+        <p class="lf site-text">
+          Follow the <a class="lf site-text" href="#install">local installation instructions</a>.
+          Import the stylesheet once in your app’s entry file. The second import adds optional SVG highlights.
+        </p>
+        <pre><code class="lf site-text">import "@alexx307/liquidfont";
+import "@alexx307/liquidfont/relief";</code></pre>
+        <h3 class="lf lf-frosted" data-liquid>Use plain HTML</h3>
+        <p class="lf site-text">
+          Extract <a class="lf site-text" href="downloads/LiquidFont.zip" download>LiquidFont.zip</a>
+          next to your HTML file. Add these lines to the document head.
+          You can skip the script for CSS-only rendering.
+        </p>
+        <pre><code class="lf site-text">&lt;link rel="stylesheet" href="liquidfont.css"&gt;
+&lt;script defer src="liquidfont.js"&gt;&lt;/script&gt;</code></pre>
+        <h3 class="lf lf-frosted" data-liquid>Text, icons and emojis</h3>
+        <p class="lf site-text">
+          Choose a base class and a finish. For icons and emojis, add a name from the catalog.
+          Use <code class="lf site-text">lf-color</code> for the original emoji colors.
+          Give meaningful icons a label and hide decorative ones with
+          <code class="lf site-text">aria-hidden="true"</code>.
+        </p>
+        <pre><code class="lf site-text">&lt;span class="lf lf-glass"&gt;144 FPS&lt;/span&gt;
+&lt;i class="lf-icon lf-home lf-gold" role="img" aria-label="Home"&gt;&lt;/i&gt;
+&lt;i class="lf-emoji lf-smile lf-glass lf-beat" role="img" aria-label="Smile"&gt;&lt;/i&gt;</code></pre>
+        <h3 class="lf lf-frosted" data-liquid>Finishes</h3>
+        <p class="lf site-text" id="finishes"></p>
+        <p class="lf site-text">
+          For small text, use a light text color on dark backgrounds and a dark color on light ones.
+          The outline disappears at 24 px and below. Use <code class="lf site-text">lf-dark</code>
+          as a shortcut for obsidian. Adaptive mode inverts the background color, so check the contrast on gray surfaces.
+        </p>
+        <h3 class="lf lf-frosted" data-liquid>Size and motion</h3>
+        <p class="lf site-text">
+          Use <code class="lf site-text">lf-2x</code> through <code class="lf site-text">lf-10x</code>
+          to scale an element relative to its parent’s font size. Add one animation from the list below.
+        </p>
+        <p class="lf site-text" id="motions"></p>
+        <p class="lf site-text">
+          Set the animation duration with <code class="lf site-text">--lf-duration: 2s</code>.
+          Animations respect the system’s reduced motion setting.
+        </p>
+        <a class="primary" href="#playground"><span class="lf site-text">Open playground</span></a>
+      </section>
+      <section id="install" class="article" hidden>
+        <h2 class="lf lf-frosted" data-liquid>Install LiquidFont</h2>
+        <h3 class="lf lf-frosted" data-liquid>Local npm package</h3>
+        <p class="lf site-text" id="npm-help">
+          Run this command from your app’s folder if the LiquidFont folder is next to it.
+          Otherwise, replace the path with the location of your local copy.
+        </p>
+        <div class="bar">
+          <span class="lf site-text">Terminal</span>
+          <button type="button" id="copy-install">
+            <i class="lf-icon lf-copy lf-frosted" data-liquid aria-hidden="true"></i>
+            <span class="lf site-text" aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <pre><code id="npm-command" class="lf site-text">npm install ../LiquidFont</code></pre>
+        <p class="lf site-text">
+          With Vite or another bundler that handles CSS imports, add these lines to your JavaScript entry file.
+          The second import is optional.
+        </p>
+        <pre><code class="lf site-text">import "@alexx307/liquidfont";
+import "@alexx307/liquidfont/relief";</code></pre>
+        <p class="lf site-text">Use the classes directly in your HTML.</p>
+        <pre><code class="lf site-text">&lt;i class="lf-icon lf-home lf-glass" role="img" aria-label="Home"&gt;&lt;/i&gt;</code></pre>
+        <h3 class="lf lf-frosted" data-liquid>Without npm</h3>
+        <p class="lf site-text">
+          The offline package includes the stylesheet, optional script, setup guide and icon license.
+        </p>
+        <a class="primary" href="downloads/LiquidFont.zip" download>
+          <i class="lf-icon lf-download lf-obsidian" aria-hidden="true"></i>
+          <span class="lf site-text">Download ZIP</span>
+        </a>
+        <h3 class="lf lf-frosted" data-liquid>Individual files</h3>
+        <p class="lf site-text">
+          <a class="lf site-text" download href="lib/liquidfont.css">liquidfont.css</a>
+          · Text, icons, emojis and animations
+        </p>
+        <p class="lf site-text">
+          <a class="lf site-text" download href="lib/liquidfont.js">liquidfont.js</a>
+          · SVG highlights
+        </p>
+        <p class="lf site-text">
+          <a class="lf site-text" download href="lib/icons/LICENSE-Tabler.txt">MIT license</a>
+          · Tabler Icons, Paweł Kuna
+        </p>
+        <p class="lf site-text"><a class="lf site-text" href="#documentation">Read the docs →</a></p>
+      </section>
+    </main>
+    <dialog aria-labelledby="name">
+      <form method="dialog">
+        <button aria-label="Close">
+          <i class="lf-icon lf-x lf-frosted" data-liquid aria-hidden="true"></i>
+        </button>
+      </form>
+      <h2 class="lf lf-frosted" data-liquid id="name"></h2>
+      <div id="symbol"></div>
+      <pre><code class="lf site-text" id="markup"></code></pre>
+      <div class="actions">
+        <button class="primary" id="copy-icon" aria-live="polite">
+          <span class="lf site-text">Copy HTML</span>
+        </button>
+        <a id="svg-file" class="secondary"><span class="lf site-text">Raw SVG ↓</span></a>
+        <a id="customize" href="#playground"><span class="lf site-text">Customize →</span></a>
+      </div>
+    </dialog>
+  </body>
+</html>
